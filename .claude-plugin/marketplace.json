@@ -1,0 +1,32 @@
+{
+  "name": "ia5d-marketplace",
+  "owner": {
+    "name": "IA5D Consulting — Karamo Sylla",
+    "email": "contactkaramo@gmail.com"
+  },
+  "metadata": {
+    "description": "Marketplace officiel IA5D Consulting — Plugins pour le développement produit tech : PRD, charte graphique, maquettes UI, specs techniques, user stories, et setup Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "ia5d-product-suite",
+      "source": "./plugins/ia5d-product-suite",
+      "description": "Suite produit IA5D Consulting — Pipeline complet : idée → PRD → charte graphique → maquettes UI → specs techniques → setup environnement Claude Code.",
+      "version": "1.3.0",
+      "author": {
+        "name": "IA5D Consulting — Karamo Sylla"
+      },
+      "keywords": [
+        "prd",
+        "product",
+        "specs",
+        "user-stories",
+        "maquettes",
+        "design-system",
+        "charte-graphique",
+        "claude-code-setup",
+        "ia5d"
+      ]
+    }
+  ]
+}
