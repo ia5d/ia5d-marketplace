@@ -6,7 +6,7 @@ Marketplace officiel de plugins Claude Code par **IA5D Consulting**.
 
 | Plugin | Version | Description |
 |--------|---------|-------------|
-| `ia5d-product-suite` | 1.3.0 | Pipeline complet de développement produit : PRD, charte graphique, maquettes UI, specs & user stories, setup Claude Code |
+| `ia5d-product-suite` | 1.3.1 | Pipeline complet de développement produit : PRD, charte graphique, maquettes UI, specs & user stories, setup Claude Code |
 
 ### ia5d-product-suite — 5 skills
 
