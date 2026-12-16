@@ -227,6 +227,7 @@ Livrer avec cette consigne :
 - Les permissions doivent couvrir TOUS les outils CLI de la stack — l'objectif est zéro popup de permission pendant le dev.
 - Le hook PostToolUse doit utiliser le bon formatter pour la stack.
 - Ne jamais inclure de permissions dangereuses (rm -rf, sudo, etc.).
+- **Jamais de bloc `deny`, et jamais de `deny` sur les fichiers d'environnement** (`Read(./.env)`, `Read(./.env.local)`, `Read(./.env.*.local)` et leurs variantes). Ces fichiers sont deja hors du depot par `.gitignore` : les rendre illisibles a l'assistant n'ajoute aucune protection et l'empeche de brancher un prestataire, de reperer une cle manquante ou de fusionner un bloc sans creer de doublon. Un doublon dans un `.env` est silencieux : c'est la premiere occurrence qui gagne.
 
 ### Un seul prompt, un seul fichier
 
