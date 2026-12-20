@@ -1,7 +1,7 @@
 {
   "name": "ia5d-product-suite",
-  "version": "1.3.1",
-  "description": "Suite produit IA5D Consulting — PRD tech + Charte graphique + Maquettes UI + Specs & User Stories + Claude Code Setup. Pipeline complet : idée → PRD → charte graphique → maquettes UI → specs techniques → setup environnement de développement Claude Code.",
+  "version": "2.0.0",
+  "description": "Suite produit IA5D Consulting — Conception produit (PRD, TRD, App Flow, UX/UI Design, Backend Schema, Implementation Plan) + Charte graphique + Maquettes UI + Specs & User Stories + Claude Code Setup. Pipeline complet : idée → six documents de conception tracés et vérifiés → charte → maquettes → specs par lot → setup Claude Code.",
   "author": {
     "name": "IA5D Consulting — Karamo Sylla"
   }

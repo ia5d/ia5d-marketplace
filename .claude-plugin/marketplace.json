@@ -11,13 +11,17 @@
     {
       "name": "ia5d-product-suite",
       "source": "./plugins/ia5d-product-suite",
-      "description": "Suite produit IA5D Consulting — Pipeline complet : idée → PRD → charte graphique → maquettes UI → specs techniques → setup environnement Claude Code.",
-      "version": "1.3.1",
+      "description": "Suite produit IA5D Consulting — Pipeline complet : idée → six documents de conception (PRD, TRD, App Flow, UX/UI, Backend Schema, Implementation Plan) → charte graphique → maquettes UI → specs par lot → setup Claude Code.",
+      "version": "2.0.0",
       "author": {
         "name": "IA5D Consulting — Karamo Sylla"
       },
       "keywords": [
         "prd",
+        "trd",
+        "app-flow",
+        "backend-schema",
+        "implementation-plan",
         "product",
         "specs",
         "user-stories",

@@ -6,13 +6,13 @@ Marketplace officiel de plugins Claude Code par **IA5D Consulting**.
 
 | Plugin | Version | Description |
 |--------|---------|-------------|
-| `ia5d-product-suite` | 1.3.1 | Pipeline complet de développement produit : PRD, charte graphique, maquettes UI, specs & user stories, setup Claude Code |
+| `ia5d-product-suite` | 2.0.0 | Pipeline complet de développement produit : six documents de conception (PRD, TRD, App Flow, UX/UI, Backend Schema, Implementation Plan), charte graphique, maquettes UI, specs & user stories, setup Claude Code |
 
 ### ia5d-product-suite — 5 skills
 
 | Skill | Rôle |
 |-------|------|
-| `prd-tech-writer` | Transforme une idée en PRD tech complet |
+| `conception-produit` | Mène la conception complète avant le code : PRD, TRD, App Flow, UX/UI Design, Backend Schema, Implementation Plan, avec registre de décisions et vérification en machine (méthode Fabara). Remplace `prd-tech-writer` |
 | `charte-graphique` | Crée une charte graphique / design system premium |
 | `maquette` | Génère les prompts UI pixel-perfect (Design System + blocs d'écrans) |
 | `spec-stories` | Rédige les spécifications techniques + user stories d'un sprint |
@@ -36,7 +36,7 @@ Marketplace officiel de plugins Claude Code par **IA5D Consulting**.
 
 Les skills sont automatiquement disponibles dans Claude Code. Exemples :
 
-- "Rédige-moi un PRD pour mon SaaS"
+- "Rédige-moi le PRD de mon SaaS", "On passe au TRD", "Fais le schéma du backend"
 - "Crée la charte graphique de mon app"
 - "Génère les maquettes de mon projet"
 - "Prépare les specs du sprint authentification"

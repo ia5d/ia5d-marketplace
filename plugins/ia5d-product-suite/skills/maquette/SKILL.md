@@ -25,7 +25,7 @@ Le skill ne génère pas le code UI lui-même — il produit le prompt qui perme
 
 Ce skill ne peut pas fonctionner sans ces deux éléments :
 
-1. **Un PRD** — Le document de spécification produit (généré par le skill `prd-tech-writer` ou fourni par l'utilisateur). C'est la source de vérité pour identifier les écrans, les parcours, les fonctionnalités et les données.
+1. **Un PRD** — Le document de spécification produit (produit par le skill `conception-produit`, avec le TRD, l'App Flow et le reste du dossier de conception, ou fourni par l'utilisateur). C'est la source de vérité pour identifier les écrans, les parcours, les fonctionnalités et les données.
 
 2. **Une charte graphique** — Le design system du projet (PDF, image, ou description textuelle). C'est la source de vérité pour les couleurs, la typographie, les espacements, les composants UI et la direction artistique.
 
